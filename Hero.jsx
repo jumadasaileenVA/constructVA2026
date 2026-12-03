@@ -1,5 +1,4 @@
-import { User } from "lucide-react";
-import { profileImage } from "./profile.png";
+import photo from "./profile.png";
 
 export default function Hero() {
   return (
@@ -33,15 +32,11 @@ export default function Hero() {
 
         <figure className="mx-auto w-full max-w-sm">
           <div className="grid-bg relative aspect-[4/5] overflow-hidden rounded-lg border border-line">
-            {photo ? (
-              <img src={photo} alt="Aileen A. Jumadas, Construction Virtual Assistant" className="h-full w-full object-cover" />
-            ) : (
-              <div className="flex h-full flex-col items-center justify-center gap-3 p-6 text-center text-steel">
-                <User size={56} strokeWidth={1.25} />
-                <p className="text-sm font-semibold">Profile photo placeholder</p>
-                <p className="text-xs text-slate">Add your photo in /public/images and set it in src/data.js</p>
-              </div>
-            )}
+            <img
+              src={photo}
+              alt="Aileen A. Jumadas, Construction Virtual Assistant"
+              className="h-full w-full object-cover object-top"
+            />
           </div>
           <figcaption className="mt-3 border-l-4 border-sky pl-3 text-sm font-semibold text-slate">
             Aileen A. Jumadas
