@@ -31,9 +31,9 @@ export default function Contact() {
           <a href={mail} className="btn btn-primary mt-8">Contact Me</a>
         </div>
         <ul className="space-y-6 rounded-lg bg-white p-8">
-          <Row icon={Mail} label="Email" value={contact.email} placeholder="[jumadasaileen@gmail.com]" href={mail} />
-          <Row icon={Globe} label="OnlineJobs.ph profile" value={contact.onlineJobs} placeholder="[https://www.onlinejobs.ph/jobseekers/info/994160]" href={contact.onlineJobs} />
-          <Row icon={Linkedin} label="LinkedIn" value={contact.linkedin} placeholder="[www.linkedin.com/in/jumadasaileenautomationva]" href={contact.linkedin} />
+          <Row icon={Mail} label="Email" value={contact.email} placeholder="jumadasaileen@gmail.com" href={mail} />
+          <Row icon={Globe} label="OnlineJobs.ph profile" value={contact.onlineJobs} placeholder="https://www.onlinejobs.ph/jobseekers/info/994160" href={contact.onlineJobs} />
+          <Row icon={Linkedin} label="LinkedIn" value={contact.linkedin} placeholder="www.linkedin.com/in/jumadasaileenautomationva" href={contact.linkedin} />
         </ul>
       </div>
     </section>
