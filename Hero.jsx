@@ -1,5 +1,5 @@
 import { User } from "lucide-react";
-import { profileImage } from "./profile.jpg";
+import { profileImage } from "./profile.png";
 
 export default function Hero() {
   return (
